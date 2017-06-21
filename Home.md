@@ -67,10 +67,10 @@ sudo python setup.py install
 ### Compilation
 
 Download tar from github, unzip and run the setup.py file
-
+```
 git clone https://github.com/wolfidan/pycosmo.git
 cd pycosmo
 sudo python setup.py install
-
+```
 # Usage
 Check the examples folder for examples of use
