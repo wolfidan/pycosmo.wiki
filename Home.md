@@ -6,6 +6,20 @@ on linux and tested with linux only. As such it is expected NOT to work on windo
 
 ## Easy way
 
+The easy way is to install either [Anaconda](https://repo.continuum.io/archive/Anaconda2-4.4.0-Linux-x86_64.sh) or [Miniconda](https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh) for Python 2.7. You will then need to install PyNIO with
+
+```
+conda install -c conda-forge pynio
+conda install icu=58. --channel conda-forge
+```
+
+Where the second command fixes some dependency issues. You will also need to install the _pyproj_ separately
+
+```
+conda install pyproj
+```
+
+That's it you should be ready to go!
 ## Hard way
 
 The hard way is to manually install all dependencies and not to use Anaconda. This is very complicated and not recommended...
