@@ -16,7 +16,7 @@ conda install icu=58. --channel conda-forge
 Where the second command fixes some dependency issues. You will also need to install the _pyproj_ library separately
 
 ```
-conda install pyproj library separately
+conda install pyproj
 ```
 
 That's it you should be ready to go!
