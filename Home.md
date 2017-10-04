@@ -21,7 +21,7 @@ conda install pyproj
 In order to be able to read COSMO files, the pynio library needs to know where the corresponding grib tables are located. Hence you need to set the environment variable NCL_GRIB_PTABLE_PATH to point to the appropriate folder. The necessary grib tables are located in the pycosmo folder under *cosmo_grib_tables*. I would suggest to add the following line to your profile (*~/.profile*) file:
 
 ```
-export NCL_GRIB_PTABLE_PATH=<location_of_pycosmo/cosmo_grib_tables/
+export NCL_GRIB_PTABLE_PATH=<location_of_pycosmo>/cosmo_grib_tables/
 ```
 That's it you should be ready to go!
 ## Hard way
